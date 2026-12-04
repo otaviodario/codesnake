@@ -1,0 +1,17 @@
+name=GO
+price=33392
+head=G
+color=100,230,255
+error=panic: runtime error: index out of range
+---
+fmt.Println("Hello, World!")
+package main
+import "fmt"
+func {{id}}(x int) int { return x * {{n}} }
+type {{Id}} struct { {{id}} int }
+{{id}} := make(chan int, {{n}})
+go func() { {{id}} <- {{n}} }()
+for i := 0; i < {{n}}; i++ { fmt.Println(i) }
+if err != nil { return err }
+var {{id}} = []string{"{{str}}"}
+defer {{id}}.Close()

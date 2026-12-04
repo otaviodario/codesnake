@@ -1,0 +1,16 @@
+name=DART
+price=82157
+head=D
+color=90,220,255
+error=Unhandled exception: RangeError
+---
+void main() => print('Hello, World!');
+final {{id}} = {{n}};
+var {{id}} = <int>[{{n}}, {{n}}];
+int {{id}}(int x) => x * {{n}};
+class {{Id}} { final int {{id}}; {{Id}}(this.{{id}}); }
+Future<void> {{id}}() async { await Future.delayed(Duration(milliseconds: {{N}})); }
+var {{id}} = {{id}} ?? {{n}};
+switch ({{id}}) { case {{n}}: break; }
+import 'dart:async';
+Stream<int> {{id}}() async* { yield {{n}}; }

@@ -1,0 +1,37 @@
+name=ASSEMBLY
+price=202137
+unlock=130
+head=A
+color=255,100,160
+error=General protection fault
+---
+msg db "Hello, World!", 0xA
+section .data
+section .text
+global _start
+_start:
+mov {{eax|ebx|ecx|edx|esi|edi}}, {{n}}
+mov {{eax|ebx|ecx|edx}}, 0x{{hex}}{{hex}}
+add {{eax|ebx|ecx|edx}}, {{n}}
+sub {{eax|ebx|ecx|edx}}, {{eax|ebx|ecx}}
+xor eax, eax
+push {{ebp|eax|ebx}}
+pop {{ebp|eax|ebx}}
+cmp {{eax|ebx|ecx}}, {{n}}
+jmp {{id}}
+jne {{id}}
+je {{id}}
+call {{id}}
+ret
+int 0x80
+inc {{ecx|eax|ebx}}
+dec {{ecx|eax|ebx}}
+lea eax, [ebx+{{n}}]
+{{id}}: db "{{str}}", 0
+mov byte [{{id}}], 0x{{hex}}
+syscall
+nop
+loop {{id}}
+shl eax, {{1|2|3|4}}
+test eax, eax
+leave

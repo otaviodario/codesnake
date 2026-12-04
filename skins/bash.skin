@@ -1,0 +1,35 @@
+name=BASH
+price=272885
+unlock=145
+head=~
+color=40,255,90
+error=bash: Permission denied
+---
+echo "Hello, World!"
+#!/bin/bash
+sudo apt update
+sudo apt install {{id}}
+git commit -m "{{str}}"
+git push origin main
+git status
+chmod +x {{id}}.sh
+ls -la | grep {{id}}
+cd .. && rm -rf {{id}}
+./{{id}}.sh &
+for i in {1..{{n}}}; do
+if [ -f {{id}}.txt ]; then
+done
+fi
+export {{ID}}={{n}}
+echo $HOME
+cat {{id}}.log | wc -l
+grep -r "{{str}}" .
+curl -s https://{{id}}.dev | jq .
+tar -xzf {{id}}.tar.gz
+kill -9 {{N}}
+ssh {{id}}@{{id}}.local
+docker run -it {{id}}
+while true; do sleep {{n}}; done
+alias {{id}}='cd ..'
+touch {{id}}.txt
+npm run {{id}}

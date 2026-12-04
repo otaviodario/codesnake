@@ -1,0 +1,17 @@
+name=JULIA
+price=300000
+head=j
+color=160,110,255
+error=MethodError: no method matching
+---
+println("Hello, World!")
+function {{id}}({{id}}::Int) return {{id}} * {{n}} end
+{{id}} = [{{n}} for {{id}} in 1:{{n}}]
+@time {{id}}({{n}})
+struct {{Id}} x::Int; y::Int end
+macro {{id}}(ex) return esc(ex) end
+using LinearAlgebra
+{{id}} = {{n}} .+ {{n}}
+try {{id}}() catch e println(e) end
+module {{Id}} end
+{{ID}} = "{{str}}"

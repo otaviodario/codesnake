@@ -1,0 +1,21 @@
+name=FORTRAN
+price=25000
+head=F
+color=140,200,255
+error=SIGSEGV in MAIN
+---
+PRINT *, 'HELLO, WORLD'
+PROGRAM {{ID}}
+INTEGER {{ID}}
+REAL {{id}}
+DO {{n}} I = 1, {{N}}
+IF ({{id}} .GT. {{n}}) GOTO {{n}}
+CALL {{ID}}({{id}})
+WRITE(*,*) '{{str}}'
+GOTO {{n}}
+END
+SUBROUTINE {{ID}}({{id}})
+COMMON /{{ID}}/ {{id}}
+DIMENSION {{id}}({{n}})
+FORMAT(I5)
+STOP

@@ -1,0 +1,19 @@
+name=ELIXIR
+price=180000
+head=e
+color=200,120,255
+error=** (FunctionClauseError)
+---
+IO.puts("Hello, World!")
+defmodule {{Id}} do
+  def {{id}}({{id}}), do: {{id}} * {{n}}
+end
+{{id}} = {{n}}
+|> Enum.map(&(&1 * 2))
+|> Enum.sum()
+case {{id}} do
+  {{n}} -> :ok
+  _ -> :error
+end
+spawn(fn -> send(self(), {:{{id}}, {{n}}}) end)
+%{count: {{n}}, name: "{{str}}"}

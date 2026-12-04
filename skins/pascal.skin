@@ -1,0 +1,22 @@
+name=PASCAL
+price=9000
+head=P
+color=120,200,255
+error=Runtime error 201 (range check)
+---
+writeln('Hello, World!');
+program {{Id}};
+var {{id}}: integer;
+begin
+{{id}} := {{n}};
+for {{id}} := 1 to {{n}} do writeln({{id}});
+if {{id}} > {{n}} then halt;
+end.
+type {{Id}} = record x, y: integer; end;
+procedure {{Id}}({{id}}: integer);
+function {{Id}}({{id}}: integer): integer;
+{{id}} := {{id}} div {{n}};
+case {{id}} of {{n}}: writeln('{{str}}'); end;
+while {{id}} > 0 do {{id}} := {{id}} - 1;
+repeat {{id}} := {{id}} + 1 until {{id}} = {{n}};
+var {{id}}: array[1..{{n}}] of char;

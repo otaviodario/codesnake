@@ -1,0 +1,17 @@
+name=C#
+price=3027
+head=#
+color=160,120,255
+error=NullReferenceException: object reference not set
+---
+Console.WriteLine("Hello, World!");
+public class {{Id}} {
+    public int {{Id}} { get; set; } = {{n}};
+}
+var {{id}} = new List<int> { {{n}}, {{n}} };
+using System.Linq;
+{{id}} = {{id}}.Where(x => x > {{n}}).ToList();
+async Task<int> {{Id}}() { await Task.Delay({{N}}); return {{n}}; }
+switch ({{id}}) { case {{n}}: break; }
+lock ({{id}}) { }
+foreach (var {{id}} in {{id}}) Console.WriteLine({{id}});

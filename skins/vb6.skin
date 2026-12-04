@@ -1,0 +1,17 @@
+name=VB6
+price=3500
+head=V
+color=120,220,255
+error=Run-time error '13': Type mismatch
+---
+Print "Hello, World!"
+Dim {{id}} As Integer
+Dim {{id}} As String: {{id}} = "{{str}}"
+Private Sub {{id}}_Click()
+    MsgBox "{{str}}"
+End Sub
+Function {{id}}(x As Integer) As Integer: {{id}} = x * {{n}}: End Function
+Public Type {{Id}}: {{id}} As Long: End Type
+For {{id}} = 1 To {{n}}: Next {{id}}
+On Error GoTo {{id}}Err
+Set {{id}} = CreateObject("Scripting.Dictionary")

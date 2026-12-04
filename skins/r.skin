@@ -1,0 +1,17 @@
+name=R
+price=110912
+head=r
+color=140,160,220
+error=Error in eval: object not found
+---
+print("Hello, World!")
+{{id}} <- {{n}}
+{{id}} <- c({{n}}, {{n}}, {{n}})
+{{id}} <- function(x) x * {{n}}
+{{id}} <- data.frame({{id}} = 1:{{n}})
+summary({{id}})
+for (i in 1:{{n}}) print(i)
+library(ggplot2)
+{{id}}[[{{n}}]] <- "{{str}}"
+tryCatch(stop("{{str}}"), error = function(e) NULL)
+{{id}}$mean <- mean({{id}})

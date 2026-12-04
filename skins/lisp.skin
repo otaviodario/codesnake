@@ -1,0 +1,17 @@
+name=LISP
+price=45000
+head=(
+color=200,160,255
+error=Stack overflow
+---
+(print "Hello, World!")
+(defun {{id}} ({{id}}) (if (< {{id}} {{n}}) (list {{id}}) nil))
+(setq {{id}} (cons {{n}} nil))
+(let (({{id}} {{n}})) (print {{id}}))
+(mapcar #'{{id}} '({{n}} {{n}} {{n}}))
+(loop for {{id}} from 1 to {{n}} do (print {{id}}))
+(car (cdr (cdr {{id}})))
+(push '{{str}} {{id}})
+(format t "~a~%" {{id}})
+(lambda ({{id}}) (* {{id}} {{id}}))
+(defmacro {{id}} (x) `(progn ,x))

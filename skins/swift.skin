@@ -1,0 +1,16 @@
+name=SWIFT
+price=18322
+head=S
+color=255,130,70
+error=Fatal error: Unexpectedly found nil
+---
+print("Hello, World!")
+let {{id}} = {{n}}
+var {{id}}: String? = "{{str}}"
+func {{id}}(_ x: Int) -> Int { return x * {{n}} }
+struct {{Id}} { var {{id}}: Int = {{n}} }
+guard let {{id}} = {{id}} else { return }
+enum {{Id}} { case a, b }
+let {{id}} = [{{n}}, {{n}}].map { $0 * 2 }
+extension Int { var {{id}}: Int { self + {{n}} } }
+if case .a = {{id}} { print("{{str}}") }

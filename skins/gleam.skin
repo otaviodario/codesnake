@@ -1,0 +1,16 @@
+name=GLEAM
+price=260000
+head=g
+color=255,180,255
+error=let assert failed
+---
+io.println("Hello, World!")
+import gleam/io
+pub fn {{id}}(x: Int) -> Int { x * {{n}} }
+const {{id}} = {{n}}
+let {{id}} = [{{n}}, {{n}}, {{n}}]
+case {{id}} { {{n}} -> "{{str}}" _ -> "" }
+pub type {{Id}} { {{Id}}({{id}}: Int) }
+let assert [{{id}}, ..] = {{id}}
+use {{id}} <- result.try({{id}}())
+fn {{id}}() { Ok({{n}}) }

@@ -1,0 +1,18 @@
+name=NIM
+price=210000
+head=n
+color=255,215,150
+error=Error: unhandled exception
+---
+echo "Hello, World!"
+let {{id}} = {{n}}
+var {{id}}: seq[int] = @[{{n}}, {{n}}]
+proc {{id}}(x: int): int = x * {{n}}
+type {{Id}} = object
+  {{id}}: int
+for i in 1..{{n}}: echo i
+case {{id}}
+of {{n}}: echo "{{str}}"
+else: discard
+import strutils
+{{id}}.add({{n}})

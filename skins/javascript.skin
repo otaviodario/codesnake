@@ -1,0 +1,17 @@
+name=JAVASCRIPT
+price=1661
+head=j
+color=240,210,60
+error=Uncaught TypeError: undefined is not a function
+---
+console.log("Hello, World!");
+const {{id}} = {{n}};
+let {{id}} = [{{n}}, {{n}}, {{n}}];
+function {{id}}({{id}}) { return {{id}} * {{n}}; }
+const {{id}} = ({{id}}) => {{id}} + 1;
+document.getElementById("{{id}}").textContent = "{{str}}";
+for (let {{id}} = 0; {{id}} < {{n}}; {{id}}++) {}
+setTimeout(() => console.log("{{str}}"), {{N}});
+const {{id}} = JSON.parse('{"{{id}}": {{n}}}');
+fetch("/api/{{id}}").then(r => r.json());
+{{id}}.push({{n}});

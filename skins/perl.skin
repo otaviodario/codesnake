@@ -1,0 +1,16 @@
+name=PERL
+price=60857
+head=%
+color=200,255,140
+error=Can't locate object method
+---
+print "Hello, World!\n";
+my ${{id}} = {{n}};
+my @{{id}} = ({{n}}, {{n}});
+sub {{id}} { my $x = shift; return $x * {{n}}; }
+my %{{id}} = (key => "{{str}}");
+foreach my ${{id}} (@{{id}}) { print "$_\n"; }
+use strict; use warnings;
+${{id}} =~ s/{{str}}/{{id}}/g;
+die "{{str}}" unless ${{id}};
+package {{Id}}; 1;

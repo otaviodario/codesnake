@@ -1,0 +1,39 @@
+name=C
+price=500
+unlock=3
+head=C
+color=170,185,210
+error=Segmentation fault (core dumped)
+---
+printf("Hello, World!\n");
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+int main(void) {
+int main(int argc, char *argv[]) {
+return 0;
+}
+{{int|long|char|float|double|size_t}} {{id}} = {{n}};
+char *{{id}} = NULL;
+int {{id}}[{{n}}];
+for (int i = 0; i < {{n}}; i++) {
+while ({{id}} > 0) {
+if ({{id}} == NULL) return 1;
+printf("%d\n", {{id}});
+free({{id}});
+char *{{id}} = malloc({{N}});
+struct {{id}} { int x, y; };
+typedef struct node *{{id}};
+memset({{id}}, 0, sizeof({{id}}));
+strcpy({{id}}, "{{str}}");
+#define {{ID}} {{n}}
+switch ({{id}}) { case {{n}}: break; }
+{{id}}++;
+x = y << 2 | 1;
+void {{id}}(int *p) {
+static const int {{id}} = {{N}};
+// TODO: fix {{id}}
+scanf("%d", &{{id}});
+FILE *f = fopen("{{id}}.txt", "r");
+unsigned char {{id}} = 0x{{hex}};
+return {{id}} * {{n}};

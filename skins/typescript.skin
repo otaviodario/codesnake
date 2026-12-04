@@ -1,0 +1,16 @@
+name=TYPESCRIPT
+price=10053
+head=T
+color=90,160,255
+error=TS2322: Type is not assignable to type
+---
+console.log("Hello, World!");
+type {{Id}} = { {{id}}: number };
+interface {{Id}} { {{id}}: string; }
+const {{id}}: number = {{n}};
+function {{id}}<T>(x: T): T { return x; }
+enum {{Id}} { A = {{n}}, B }
+let {{id}}: Array<string> = ["{{str}}"];
+export default {{id}};
+const {{id}} = {{id}} as const;
+class {{Id}} implements {{Id}} {}

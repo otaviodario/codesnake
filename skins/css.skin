@@ -1,0 +1,16 @@
+name=CSS
+price=1230
+head=*
+color=120,200,255
+error=Unknown property ignored
+---
+/* Hello, World! */
+.{{id}} { margin: {{n}}px; }
+#{{id}} { display: flex; }
+@media (max-width: {{N}}px) { .{{id}} { display: none; } }
+a:hover { color: #{{hex}}{{hex}}{{hex}}; }
+.{{id}}:nth-child({{n}}) { order: {{n}}; }
+@keyframes {{id}} { from { opacity: 0; } to { opacity: 1; } }
+{{id}} { border-radius: {{n}}px; }
+div > .{{id}} { padding: {{n}}px {{n}}px; }
+body { font-family: {{id}}, sans-serif; }

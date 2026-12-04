@@ -1,0 +1,16 @@
+name=HASKELL
+price=149731
+head=H
+color=150,150,255
+error=Non-exhaustive patterns in case
+---
+main = putStrLn "Hello, World!"
+{{id}} :: Int
+{{id}} = {{n}}
+{{id}} x = x * {{n}}
+data {{Id}} = {{Id}} { {{id}} :: Int }
+main' = mapM_ print [{{n}}..{{N}}]
+case {{id}} of { {{n}} -> "{{str}}"; _ -> "" }
+let {{id}} = [x | x <- [1..{{n}}], even x]
+instance Show {{Id}} where show _ = "{{str}}"
+{{id}} <$> Just {{n}}

@@ -1,0 +1,19 @@
+name=ADA
+price=120000
+head=A
+color=110,230,190
+error=CONSTRAINT_ERROR
+---
+Put_Line("Hello, World!");
+with Ada.Text_IO; use Ada.Text_IO;
+procedure {{Id}} is
+   {{id}} : Integer := {{n}};
+begin
+   for {{ID}} in 1 .. {{n}} loop
+      {{id}} := {{id}} + {{ID}};
+   end loop;
+end {{Id}};
+type {{Id}} is range 0 .. {{N}};
+{{id}} : constant String := "{{str}}";
+case {{id}} is when {{n}} => null; when others => null; end case;
+package {{Id}} is end {{Id}};

@@ -1,0 +1,20 @@
+name=BASIC
+price=2000
+head=B
+color=255,215,90
+error=?SYNTAX ERROR IN {{n}}
+---
+PRINT "HELLO, WORLD"
+10 REM {{ID}} PROGRAM
+20 LET {{id}} = {{n}}
+30 PRINT "{{str}}"
+40 FOR I = 1 TO {{n}}
+50 NEXT I
+60 IF {{id}} > {{n}} THEN GOTO 100
+70 INPUT {{id}}$
+80 GOSUB 200
+90 END
+100 DIM {{id}}({{n}})
+110 POKE {{N}}, {{n}}
+120 GOTO 30
+130 RETURN

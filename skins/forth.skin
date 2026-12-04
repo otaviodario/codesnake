@@ -1,0 +1,17 @@
+name=FORTH
+price=80000
+head=:
+color=255,120,200
+error=stack underflow
+---
+." Hello, World!" CR
+: {{ID}} {{n}} * ;
+{{n}} {{n}} + .
+{{id}} @ .
+{{n}} 0 DO I . LOOP
+: {{ID}} DUP DROP SWAP OVER ;
+VARIABLE {{ID}}
+{{n}} {{ID}} !
+{{n}} CONSTANT {{ID}}
+{{ID}} @ {{n}} > IF {{n}} THEN
+: {{ID}} BEGIN 1- DUP 0= UNTIL ;

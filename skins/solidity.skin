@@ -1,0 +1,16 @@
+name=SOLIDITY
+price=140000
+head=s
+color=180,255,160
+error=revert: require failed
+---
+string public greeting = "Hello, World!";
+pragma solidity ^0.8.{{n}};
+contract {{Id}} {
+  uint256 public {{id}} = {{n}};
+  mapping(address => uint256) {{id}};
+  event {{Id}}(address indexed who, uint256 amount);
+  function {{id}}(uint256 x) public pure returns (uint256) { return x * {{n}}; }
+  modifier only{{Id}}() { _; }
+  require({{id}} > {{n}}, "{{str}}");
+}

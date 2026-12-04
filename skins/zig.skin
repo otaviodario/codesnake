@@ -1,0 +1,18 @@
+name=ZIG
+price=420000
+head=z
+color=255,190,80
+error=panic: index out of bounds
+---
+const std = @import("std");
+pub fn main() !void { std.debug.print("Hello, World!\n", .{}); }
+const {{id}} = {{n}};
+var {{id}}: u{{n}} = {{n}};
+fn {{id}}(comptime T: type, {{id}}: T) T { return {{id}}; }
+for (0..{{n}}) |{{id}}| { _ = {{id}}; }
+const {{ID}} = [_]u8{ 0x{{hex}} };
+try std.io.getStdOut().writeAll("{{str}}\n");
+defer {{id}}.deinit();
+if ({{id}} == {{n}}) @panic("{{str}}");
+const {{Id}} = struct { x: i32 };
+switch ({{id}}) { {{n}} => {}, else => {} }

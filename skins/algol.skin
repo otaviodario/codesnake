@@ -1,0 +1,16 @@
+name=ALGOL
+price=95000
+head=^
+color=150,210,255
+error=ALGOL: ILLEGAL BOUND
+---
+begin print('Hello, World!') end
+integer {{id}}; {{id}} := {{n}};
+array {{id}}[1:{{n}}];
+procedure {{id}}(x); integer x; begin {{id}} := x * {{n}} end;
+for {{id}} := 1 step 1 until {{n}} do print({{id}});
+if {{id}} > {{n}} then goto {{id}};
+real procedure {{Id}}; begin end;
+comment {{str}};
+boolean {{id}}; {{id}} := true;
+switch {{id}} := L1, L2;

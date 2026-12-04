@@ -1,0 +1,16 @@
+name=KOTLIN
+price=13572
+head=K
+color=190,110,255
+error=java.lang.NullPointerException
+---
+println("Hello, World!")
+val {{id}} = {{n}}
+var {{id}}: Int? = null
+fun {{id}}(x: Int) = x * {{n}}
+data class {{Id}}(val {{id}}: Int)
+fun main() = println("{{str}}")
+{{id}}?.let { println(it) }
+when ({{id}}) { {{n}} -> println("{{str}}") }
+val {{id}} = listOf({{n}}, {{n}}).map { it * 2 }
+object {{Id}} { const val {{ID}} = {{n}} }

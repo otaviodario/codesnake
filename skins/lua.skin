@@ -1,0 +1,16 @@
+name=LUA
+price=24735
+head=l
+color=70,120,255
+error=attempt to index a nil value
+---
+print("Hello, World!")
+local {{id}} = {{n}}
+function {{id}}(x) return x * {{n}} end
+local {{id}} = {}
+for i = 1, {{n}} do {{id}}[i] = i end
+{{id}}.{{id}} = "{{str}}"
+if {{id}} > {{n}} then print({{id}}) end
+local {{id}} = setmetatable({}, {})
+pcall(function() error("{{str}}") end)
+while {{id}} > 0 do {{id}} = {{id}} - 1 end

@@ -1,0 +1,17 @@
+name=HTML
+price=911
+head=H
+color=255,140,90
+error=Unexpected token: </div>
+---
+<h1>Hello, World!</h1>
+<div id="{{id}}" class="{{id}}">
+<p>{{str}}</p>
+<img src="{{id}}.png" alt="{{id}}">
+<a href="#{{id}}">{{Id}}</a>
+<ul><li>{{n}}</li></ul>
+<input type="text" name="{{id}}">
+<meta charset="utf-8">
+<section id="{{ID}}">
+</section>
+<script src="{{id}}.js"></script>

@@ -1,0 +1,16 @@
+name=RUST
+price=45079
+head=R
+color=230,120,90
+error=thread 'main' panicked
+---
+println!("Hello, World!");
+let {{id}} = {{n}};
+let mut {{id}}: Vec<u32> = vec![{{n}}, {{n}}];
+fn {{id}}(x: i32) -> i32 { x * {{n}} }
+struct {{Id}} { {{id}}: u8 }
+impl {{Id}} { fn new() -> Self { Self { {{id}}: {{n}} } } }
+match {{id}} { {{n}} => {}, _ => {} }
+let {{id}} = Some({{n}}).unwrap_or(0);
+use std::collections::HashMap;
+let {{id}}: Result<(), String> = Err("{{str}}".into());

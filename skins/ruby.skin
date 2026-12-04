@@ -1,0 +1,18 @@
+name=RUBY
+price=7447
+head=r
+color=220,60,60
+error=NoMethodError: undefined method
+---
+puts "Hello, World!"
+class {{Id}}
+  attr_accessor :{{id}}
+  def initialize; @{{id}} = {{n}}; end
+end
+{{id}} = [{{n}}, {{n}}].map { |x| x * 2 }
+{{id}}.each do |{{id}}| puts {{id}} end
+def {{id}}(*args) = args.sum
+{{id}} = "{{str}}".upcase
+unless {{id}} > {{n}} then exit end
+begin; raise "{{str}}"; rescue => e; end
+{{id}} = { :{{id}} => {{n}} }

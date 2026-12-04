@@ -1,0 +1,16 @@
+name=SMALLTALK
+price=35000
+head=S
+color=255,170,210
+error=doesNotUnderstand: returned nil
+---
+Transcript show: 'Hello, World!'; cr.
+{{id}} := {{n}}.
+{{id}} := OrderedCollection new add: {{n}}; yourself.
+{{Id}} extend [ {{id}} [ ^{{n}} ] ]
+{{id}} do: [:x | Transcript show: x printString ].
+1 to: {{n}} do: [:i | Transcript show: i printString ].
+{{id}} ifTrue: [ Transcript show: '{{str}}' ].
+{{id}} := Dictionary new at: #{{id}} put: {{n}}; yourself.
+[ {{id}} value ] on: Error do: [:e | e return: nil ].
+{{id}} := {{id}} + {{n}}.

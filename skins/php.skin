@@ -1,0 +1,16 @@
+name=PHP
+price=4086
+head=%
+color=140,150,255
+error=Fatal error: Uncaught Exception
+---
+<?php echo "Hello, World!";
+${{id}} = {{n}};
+function {{id}}(${{id}}) { return ${{id}} * {{n}}; }
+class {{Id}} { public ${{id}}; }
+${{id}} = array({{n}}, {{n}});
+foreach (${{id}} as $v) echo $v;
+echo "{{str}}\n";
+header("Location: /{{id}}.php");
+mysqli_query($conn, "SELECT * FROM {{id}}");
+$_GET["{{id}}"] ?? "{{str}}";

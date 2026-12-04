@@ -1,0 +1,16 @@
+name=SQL
+price=5516
+head=S
+color=255,200,80
+error=ERROR: syntax error at or near ")"
+---
+SELECT 'Hello, World!';
+CREATE TABLE {{id}} ({{id}} INT PRIMARY KEY, {{id}} VARCHAR(255));
+INSERT INTO {{id}} VALUES ({{n}}, '{{str}}');
+SELECT {{id}}, COUNT(*) FROM {{id}} GROUP BY {{id}} HAVING COUNT(*) > {{n}};
+UPDATE {{id}} SET {{id}} = {{N}} WHERE {{id}} = {{n}};
+DELETE FROM {{id}} WHERE {{id}} < {{n}};
+CREATE INDEX idx_{{id}} ON {{id}}({{id}});
+SELECT * FROM {{id}} JOIN {{id}} USING ({{id}}) LIMIT {{n}};
+ALTER TABLE {{id}} ADD COLUMN {{id}} INT DEFAULT {{n}};
+WITH {{id}} AS (SELECT {{n}} AS x) SELECT * FROM {{id}};

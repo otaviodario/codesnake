@@ -1,0 +1,16 @@
+name=OCAML
+price=240000
+head=o
+color=255,140,200
+error=Fatal error: exception Not_found
+---
+print_endline "Hello, World!";;
+let {{id}} = {{n}};;
+let rec {{id}} n = if n <= 0 then 0 else n + {{id}} (n - 1);;
+type {{id}} = { {{id}} : int; mutable count : int };;
+let {{id}} = List.map (fun x -> x * {{n}}) [1; 2; 3];;
+match {{id}} with | {{n}} -> () | _ -> ();;
+let {{id}} = ref {{n}} in incr {{id}};;
+module {{Id}} = struct let {{id}} = {{n}} end;;
+let () = Printf.printf "%s\n" "{{str}}";;
+exception {{Id}} of string;;

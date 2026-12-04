@@ -1,0 +1,19 @@
+name=JAVA
+price=2242
+head=J
+color=255,120,60
+error=Exception in thread "main" NullPointerException
+---
+System.out.println("Hello, World!");
+public class {{Id}} {
+    private int {{id}} = {{n}};
+    public static void main(String[] args) {}
+}
+for (int {{id}} = 0; {{id}} < {{n}}; {{id}}++) {}
+List<String> {{id}} = new ArrayList<>();
+{{id}}.add("{{str}}");
+import java.util.*;
+@Override
+public String toString() { return "{{Id}}"; }
+throw new IllegalStateException("{{str}}");
+synchronized ({{id}}) {}

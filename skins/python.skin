@@ -1,0 +1,18 @@
+name=PYTHON
+price=675
+head=P
+color=90,165,255
+error=IndentationError: unexpected indent
+---
+print("Hello, World!")
+def {{id}}({{id}}):
+    return {{id}} * {{n}}
+{{id}} = [{{n}}, {{N}}, {{n}}]
+for {{id}} in range({{n}}):
+    print({{id}})
+class {{Id}}:
+    {{id}} = "{{str}}"
+import {{id}}
+with open("{{id}}.txt") as f:
+    pass
+lambda {{id}}: {{id}} ** 2

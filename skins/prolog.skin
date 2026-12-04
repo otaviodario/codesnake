@@ -1,0 +1,16 @@
+name=PROLOG
+price=55000
+head=:
+color=200,255,170
+error=Unknown procedure
+---
+:- initialization(main).
+main :- write('Hello, World!'), nl.
+{{id}}({{n}}).
+{{id}}(X) :- X > {{n}}, write(X).
+{{id}}(X, Y) :- Y is X * {{n}}.
+?- {{id}}({{n}}, Z).
+:- dynamic {{id}}/1.
+{{id}}([H|T]) :- write(H), {{id}}(T).
+findall(X, {{id}}(X), L).
+assert({{id}}({{n}})).
